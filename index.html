@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чубарева Д.Д. ІО-46 ЛР-5 Варіант 108</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <section class="task-section">
+            <h2>Завдання 1. Форма для заповнення</h2>
+            <form id="user-form" novalidate>
+                <div class="form-row">
+                    <label for="pib">ПІБ (ТТТТТТ Т.Т.)</label>
+                    <input type="text" id="pib" placeholder="Чубарева Д.Д.">
+                </div>
+                <div class="form-row">
+                    <label for="phone">Телефон ((ЧЧЧ)-ЧЧЧ-ЧЧ-ЧЧ)</label>
+                    <input type="text" id="phone" placeholder="(099)-123-45-67">
+                </div>
+                <div class="form-row">
+                    <label for="id-card">ID-card (ТТ №ЧЧЧЧЧЧ)</label>
+                    <input type="text" id="id-card" placeholder="АБ №123456">
+                </div>
+                <div class="form-row">
+                    <label for="faculty">Факультет (ТТТТ)</label>
+                    <input type="text" id="faculty" placeholder="ФІОТ">
+                </div>
+                <div class="form-row">
+                    <label for="birth-date">Дата народження (ЧЧ.ЧЧ.ЧЧЧЧ)</label>
+                    <input type="text" id="birth-date" placeholder="28.06.2007">
+                </div>
+                <button type="submit" id="submit-btn">Підтвердити</button>
+            </form>
+        </section>
+
+        <section class="task-section">
+            <h2>Завдання 2. Таблиця 6×6 (Варіант 36 / 8)</h2>
+            <div class="palette-box">
+                <label for="color-picker">Оберіть колір з палітри:</label>
+                <input type="color" id="color-picker" value="#ff4d4d">
+            </div>
+            <table id="grid-table"></table>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
